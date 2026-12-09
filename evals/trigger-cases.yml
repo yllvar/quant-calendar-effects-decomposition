@@ -1,0 +1,7 @@
+should:
+  - "Hold SPY only around month-end"
+  - "Split SPY returns overnight vs intraday"
+  - "Test the Halloween effect Nov-Apr vs May-Oct"
+should_not:
+  - "12-1 momentum long-short backtest"
+  - "Size this trade by ATR"
